@@ -1,8 +1,4 @@
-On this page, we provide more extensive documentation pertaining to the LA-PDFText library. 
-
-# System Overview
-
-## Installation Instructions 
+# Installation Instructions 
 
 The current version of LA-PDFText requires Java 1.6 in order to run and supports the following operating systems: 
 
