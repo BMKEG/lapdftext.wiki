@@ -10,6 +10,8 @@ Mac and windows users can run their installers by simply double-clicking the ins
 
 _Note: OS X 10.8 (Mountain Lion) introduced a new security feature that, by default, limits "acceptable" applications to only those downloaded from the Mac App store. Thankfully, you can alter this in the system preferences. Go to "Security & Privacy" and change the "Allow applications downloaded from:" to "Anywhere". LA-PDFText will launch successfully after this change._
 
+# Command-line functionality 
+
 Usage of the tool as a software application is currently based on a set of command-line functions. 
 
   * ```blockify``` - obtain XML-data for each block and no classification.  
