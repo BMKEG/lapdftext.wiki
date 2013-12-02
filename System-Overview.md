@@ -1,4 +1,4 @@
-### Installation Instructions 
+## Installation Instructions 
 
 Follow this link to for one-click installers for LAPDF-Text:
 
@@ -15,7 +15,7 @@ Mac and windows users can run their installers by simply double-clicking the ins
 
 _Note: OS X 10.8 (Mountain Lion) introduced a new security feature that, by default, limits "acceptable" applications to only those downloaded from the Mac App store. Thankfully, you can alter this in the system preferences. Go to "Security & Privacy" and change the "Allow applications downloaded from:" to "Anywhere". LA-PDFText will launch successfully after this change._
 
-### Command-line functionality 
+## Command-line functionality 
 
 Usage of the tool as a software application is currently based on a set of command-line functions. 
 
@@ -104,7 +104,7 @@ when the originating PDF file is removed.
 
 Note that this function has not been fully tested and may fail. 
 
-### Recommended use of the system.
+## Recommended use of the system.
 
  
 
