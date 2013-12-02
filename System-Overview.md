@@ -19,7 +19,7 @@ _Note: OS X 10.8 (Mountain Lion) introduced a new security feature that, by defa
 
 Usage of the tool as a software application is currently based on a set of command-line functions. 
 
-**blockStatistics** ```input-dir-or-file``` [```output-dir```]
+**$ blockStatistics** ```input-dir-or-file``` [```output-dir```]
 
 * ```input-dir-or-file``` - the full path to the PDF file or directory to be extracted 
 * ```output-dir``` (optional or '-') - the full path to the output directory 
@@ -27,7 +27,7 @@ Usage of the tool as a software application is currently based on a set of comma
 Running this command on a PDF file or directory will generate 
 statistics about each chunk in each pdf document .
 
-**blockify** ```input-dir-or-file``` [```output-dir```]
+**$ blockify** ```input-dir-or-file``` [```output-dir```]
 
 * ```input-dir-or-file``` - the full path to the PDF file or directory to be extracted 
 * ```output-dir``` (optional or '-') - the full path to the output directory 
@@ -35,7 +35,7 @@ statistics about each chunk in each pdf document .
 Running this command on a PDF file or directory will attempt to generate 
 one XML document per file with unnannotated text chunks .
 
-**blockifyClassify** ```input-dir-or-file``` [```output-dir```] [```rule-file```]
+**$ blockifyClassify** ```input-dir-or-file``` [```output-dir```] [```rule-file```]
 
 * ```input-dir-or-file``` - the full path to the PDF file or directory to be extracted 
 * ```output-dir``` (optional or '-') - the full path to the output directory 
@@ -44,7 +44,7 @@ one XML document per file with unnannotated text chunks .
 Running this command on a PDF file or directory will attempt to generate 
 one XML document per file with text chunks annotated with section.
 
-**debugChunkFeatures** ```input-dir-or-file``` [```output-dir```] [```rule-file```]
+**$ debugChunkFeatures** ```input-dir-or-file``` [```output-dir```] [```rule-file```]
 
 * ```input-dir-or-file``` - the full path to the PDF file or directory to be extracted 
 * ```output-dir``` (optional or '-') - the full path to the output directory 
@@ -52,7 +52,7 @@ one XML document per file with text chunks annotated with section.
 
 Running this command on a PDF file or directory will generate a CSV file for the PDF that can act as a template for rule files. All available features are listed .
 
-**extractFullText** ```input-dir-or-file``` [```output-dir```] [```rule-file```] [```sec1``` ... ```secN```]
+**$ extractFullText** ```input-dir-or-file``` [```output-dir```] [```rule-file```] [```sec1``` ... ```secN```]
 
 * ```input-dir-or-file``` - the full path to the PDF file or directory to be extracted 
 * ```output-dir``` (optional or '-') - the full path to the output directory 
@@ -65,7 +65,7 @@ font change (i.e. for papers that use a smaller font for methods sections).
 Figure legends are moved to the end of the paper (but included), and 
 tables are dropped.
 
-**imagifyBlocks** ```input-dir-or-file``` [```output-dir```] 
+**$ imagifyBlocks** ```input-dir-or-file``` [```output-dir```] 
 
 * ```input-dir-or-file``` - the full path to the PDF file or directory to be extracted 
 * ```output-dir``` (optional or '-') - the full path to the output directory 
@@ -75,7 +75,7 @@ one image per page with text chunks drawn out with labels describing
 the predominant Font + Style of each block. This is helpful in developing
 rule files.
 
-**imagifySections** ```input-dir-or-file``` [```output-dir```] [```rule-file```]
+**$ imagifySections** ```input-dir-or-file``` [```output-dir```] [```rule-file```]
 
 * ```input-dir-or-file``` - the full path to the PDF file or directory to be extracted 
 * ```output-dir``` (optional or '-') - the full path to the output directory 
@@ -85,7 +85,7 @@ Running this command on a PDF file or directory will attempt to generate
 one image per page with text chunks drawn out with section labels.
 This is intended to provide a debugging tool.
 
-**watchPdfFolder** ```COMMAND``` ```dir-to-be-watched``` ```output-dir``` [```rule-file```]
+**$ watchPdfFolder** ```COMMAND``` ```dir-to-be-watched``` ```output-dir``` [```rule-file```]
 
 * ```COMMAND``` - the command to be executed: 
  - ImagifyBlock
@@ -104,6 +104,9 @@ when the originating PDF file is removed.
 
 Note that this function has not been fully tested and may fail. 
 
-***
+#### Recommended use of the system.
+
+ 
+
 
 Note: The development of rule files will be covered in more detail in another page.
