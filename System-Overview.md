@@ -127,3 +127,5 @@ Note that this command will attempt to order the blocks to place text that does 
 ### Step 5 - Develop your own rule files with ```debugChunkFeatures```
 
 If you run the ```debugChunkFeatures``` command on the PDF file, the system will generate a CSV file that you can use as a template for developing rules. If you open the CSV file in Excel, each row is a separate block and each column are the various features used to enact classification rules on each block. It is possible to code each rule column to improve the quality of the rules being used to classify each block. We will describe this process in more detail in another Wiki page on this site presently, but the file generated should provide a working model from which you can try to build your own rule files.  
+
+Having started to develop your own rule files, iterate through steps 1-4 to try to improve performance for each set of documents with different formatting. This should allow you to extract text from PDF files accurately with a little time investment into developing your own rule files for your own documents.  
