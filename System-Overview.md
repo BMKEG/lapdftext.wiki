@@ -2,7 +2,7 @@
 
 Follow this link to for one-click installers for LAPDF-Text:
 
-http://bmkeg.github.io/lapdfInstallers.html
+[https://bmkeg.github.io/lapdftext/01installation.html](https://bmkeg.github.io/lapdftext/01installation.html)
 
 Once built, you can use the command line to issue text extraction commands on PDF files.
 The current version of LA-PDFText requires Java 1.6 in order to run and supports the following operating systems: 
